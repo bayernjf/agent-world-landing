@@ -15,6 +15,16 @@
 | AWL-03 | 与 hub 产品卡封面一致 | open | p3 | self | 引用构建产出的 preview.png | `handoff.md` 下一步 4 | 2026-09-11 |
 <!-- /tier:todos -->
 
+## 文档地图
+
+- 文档入口：`docs/README.md`。
+- 待办入口：本文件 `## 待办登记（标准）`。
+
+## 归档惯例
+
+- 最近 5 条变更保留在本文件；更早记录滚入 `docs/handoff-archive-YYYY-MM-DD.md`。
+- 归档文件冻结只读，不再追加新决策。
+
 ## 项目概况
 Agent World 落地页：游戏化的多智能体编排工作台（Agent 是厂房、token 是电力、产出沿管道流转）。
 Astro 7 静态站点（`output: 'static'`），中英双语（`/` 英文默认，`/zh/` 中文），React 19 island
